@@ -9,3 +9,8 @@ Le groupe est constitué de
 * ### Amsatou Diop
 * ### Abdoulaye Diaw
 
+**## 05/03/2020: Mise en place du Repository github du projet**
+[Repository](https://github.com/Laye1997/Visualisation-Interactive)
+
+**## 05/03/2020 : Design sketches avec les Five Design Sketches**
+**## 05-23/03/2020 : Itération sur le sujet**
