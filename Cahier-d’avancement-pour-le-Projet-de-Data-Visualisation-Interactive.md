@@ -1,4 +1,4 @@
-#**Cahier d’avancement pour le Projet de Data Visualisation Interactive**
+# **Cahier d’avancement pour le Projet de Data Visualisation Interactive**
 
 ###  **04/03/2020 : Choix d'un sujet**
 ### **04/03/2020: Constitution des groupes**
