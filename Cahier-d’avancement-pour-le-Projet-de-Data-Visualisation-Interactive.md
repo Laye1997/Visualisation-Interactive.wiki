@@ -5,7 +5,7 @@ Nous avons choisi comme thématique les _**données sur l'etat du commerce intra
 _**de la CEDEAO**_
 ## **04/03/2020: Constitution des groupes**
 Le groupe est constitué de 
-### Fatoumata Badji
-### Amsatou Diop
-### Abdoulaye Diaw
+* ### Fatoumata Badji
+* ### Amsatou Diop
+* ### Abdoulaye Diaw
 
