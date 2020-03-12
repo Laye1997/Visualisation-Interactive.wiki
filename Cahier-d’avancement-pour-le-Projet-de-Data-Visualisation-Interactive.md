@@ -5,10 +5,10 @@ Nous avons choisi comme thématique les _**données sur l'etat du commerce intra
 _**de la CEDEAO**_
 ### **04/03/2020: Constitution des groupes**
 Le groupe est constitué de 
-Fatoumata Badji
-Amsatou Diop
-Abdoulaye Diaw
-###  **05/03/2020: Repository github du projet en place**
-###  **05/03/2020 : Design sketches avec les Five Design Sketches**
-###  **05-23/03/2020 : Itération sur le sujet**
+### Fatoumata Badji
+### Amsatou Diop
+### Abdoulaye Diaw
+###  **05/03/2020:** Repository github du projet en place
+###  **05/03/2020 :** Design sketches avec les Five Design Sketches
+###  **05-23/03/2020 :** Itération sur le sujet
 
