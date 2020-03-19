@@ -16,4 +16,6 @@ Le groupe est constitué de
 ![Brainstorming1](https://github.com/Laye1997/Visualisation-Interactive/blob/master/brainstorming.jpg)
 ![Layout](https://github.com/Laye1997/Visualisation-Interactive/blob/master/layout.jpg)
 
-## ** 05-23/03/2020 : Itération sur le sujet**
+## ** 05-23/03/2020 : Création d’un 
+Gist ** 
+Nous avons créé un gist pour l’observation de la carte [Carte Cedeao](https://gist.github.com/Laye1997/35158e5f3f271ee42534e3613aef8c88)
