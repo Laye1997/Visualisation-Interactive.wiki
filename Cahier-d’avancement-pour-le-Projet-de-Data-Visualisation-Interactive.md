@@ -42,4 +42,7 @@ Elle indique sous clic le nom du pays et affiche son poids sur le commerce inter
 ### Mise en place d'un diagramme circulaire
 VOIR IMAGE
 
+## Diagramme Balance commerciale
+VOIR IMAGE
+![Balance commerciale en US DOLLAR](https://github.com/Laye1997/Visualisation-Interactive/blob/master/balance%20commerciale.PNG)
  
