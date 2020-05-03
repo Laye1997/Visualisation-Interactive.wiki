@@ -44,7 +44,7 @@ VOIR IMAGE
 
 ## Diagramme Balance commerciale
 VOIR IMAGE
-
+![](https://github.com/Laye1997/Visualisation-Interactive/blob/master/Dataviz%20final/capture/Capture1.PNG)
 
 ##Répartition import export
 Voir image
