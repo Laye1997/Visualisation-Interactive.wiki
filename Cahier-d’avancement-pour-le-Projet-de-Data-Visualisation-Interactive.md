@@ -44,7 +44,7 @@ VOIR IMAGE
 
 ## Diagramme Balance commerciale
 VOIR IMAGE
-![Balance commerciale en US DOLLAR](https://github.com/Laye1997/Visualisation-Interactive/blob/master/balance%20commerciale.PNG)
+
 
 ##Répartition import export
 Voir image
